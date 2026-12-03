@@ -14,7 +14,7 @@ The Talent Profile Agent is an Agent-type Workday Extend app. Ask it about a wor
 
 ## Demo
 
-<!-- Drag and drop the demo video (MP4, under 10 MB) here when editing this README on GitHub -->
+https://github.com/user-attachments/assets/981190b0-c578-4512-bc2e-ba1cb9a275a0
 
 ---
 
